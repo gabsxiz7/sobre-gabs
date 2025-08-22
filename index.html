@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gabs • Portfólio ✨</title>
+  <meta name="description" content="Site pessoal da Gabs — estudante de Informática e futura cientista da computação. Portfólio, projetos e contato." />
+  <meta name="theme-color" content="#ff4da6" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="container nav" aria-label="Navegação principal">
+      <div class="brand"><span class="logo" aria-hidden="true"></span> <span>Gabs</span></div>
+      <nav>
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#trajetoria">Trajetória</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#estudos">ENEM</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema">🌙</button>
+        <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu">Menu</button>
+      </div>
+    </div>
+    <div class="container mobile-menu" id="mobileMenu" role="menu">
+      <a href="#sobre">Sobre</a>
+      <a href="#trajetoria">Trajetória</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#estudos">ENEM</a>
+      <a href="#contato">Contato</a>
+    </div>
+  </header>
+
+  <main class="container hero" id="home">
+    <section class="hero-card">
+      <span class="kicker">Oi! Eu sou a Gabs ✨</span>
+      <h1>Estudante de Informática & futura <span style="background:linear-gradient(90deg,var(--brand),var(--brand-2)); -webkit-background-clip:text; background-clip:text; color:transparent">Cientista da Computação</span> 💖</h1>
+      <p class="subtitle">Tenho 17 anos, Mongaguá–SP. Concluí o técnico na ETEC Adolpho Berezin e tô focada no ENEM 2025. Amo <strong>web</strong>, <strong>BD</strong>, <strong>segurança</strong> e criar coisas úteis pra minha cidade.</p>
+      <div class="cta">
+        <a class="btn" href="#projetos">Ver projetos</a>
+        <a class="btn secondary" href="#contato">Falar comigo</a>
+      </div>
+      <div class="meta">
+        <span class="chip">Objetivo: Computação em universidade pública</span>
+        <span class="chip">ENEM 2025 em foco</span>
+        <span class="chip">@gabsdailyfit</span>
+      </div>
+    </section>
+
+    <aside class="perfil" aria-label="Foto de perfil">
+      <!-- Troque o src da imagem abaixo pela sua foto -->
+      <div class="perfil-inner">
+        <img id="foto-perfil" src="IMG/image.png" alt="Foto da Gabs" />
+        <div class="ring"></div>
+      </div>
+    </aside>
+  </main>
+
+  <section id="sobre" class="container">
+    <h2 class="section-title">Sobre mim</h2>
+    <p class="lead">Apaixonada por tech, focada e sem mimimi. Na ETEC, passei por web (HTML, CSS, JS, PHP), bancos de dados (MySQL) e infra (Windows Server & Linux). Também amo treinar e postar no <strong>@gabsdailyfit</strong>. Meu plano: entrar em Ciência da Computação e continuar construindo projetos que resolvem problemas reais.</p>
+    <div class="grid grid-3" style="margin-top:1rem">
+      <div class="card"><h3>O que me move</h3><p>Criar soluções úteis, aprender rápido e publicar. Simples assim.</p></div>
+      <div class="card"><h3>Valores</h3><p>Disciplina, responsabilidade pessoal e foco em resultado. Bora pra cima.</p></div>
+      <div class="card"><h3>No momento</h3><p>Ferreto em dia pra Matemática e portfólio crescendo.</p></div>
+    </div>
+  </section>
+
+  <section id="trajetoria" class="container">
+    <h2 class="section-title">Trajetória</h2>
+    <div class="timeline">
+      <div class="t-item"><strong>2025</strong> — Apresentei meu TCC e participei da Feira de TCC com o <em>MongaMap</em> (turismo + gamificação). <small>(Web • PHP • MySQL • JS)</small></div>
+      <div class="t-item"><strong>2025</strong> — Labs de Windows Server (AD, DHCP, DNS, IIS) e NGINX no Linux. <small>(VirtualBox)</small></div>
+      <div class="t-item"><strong>2024–2025</strong> — Sites e estudos de segurança (SQL Injection, reCAPTCHA).</div>
+      <div class="t-item"><strong>2023–2025</strong> — Técnico em Informática — ETEC Adolpho Berezin (concluído).</div>
+    </div>
+  </section>
+
+  <section id="projetos" class="container">
+    <h2 class="section-title">Projetos em destaque 💅</h2>
+    <div class="grid grid-2">
+      <article class="card project">
+        <div class="thumb" aria-hidden="true" style="background-image:linear-gradient(135deg,rgba(255,77,166,.45),rgba(179,136,255,.40)),url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=800&auto=format&fit=crop'); background-size:cover; background-position:center"></div>
+        <div>
+          <h3>MongaMap — Cada Rota é Uma Nova Descoberta</h3>
+          <p>Plataforma web gamificada para conhecer pontos turísticos de Mongaguá. Login, quizzes, ranking, comentários e QR Codes.</p>
+          <p><span class="chip">PHP</span> <span class="chip">MySQL</span> <span class="chip">HTML/CSS/JS</span></p>
+          <a class="more" href="#" aria-label="Abrir MongaMap">Ver online</a>
+        </div>
+      </article>
+      <article class="card project">
+        <div class="thumb" aria-hidden="true" style="background-image:linear-gradient(135deg,rgba(255,77,166,.45),rgba(179,136,255,.40)),url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=800&auto=format&fit=crop'); background-size:cover; background-position:center"></div>
+        <div>
+          <h3>Connect 60+ — Inclusão para Todos</h3>
+          <p>Tutoriais simples para ensinar o básico de apps populares a pessoas idosas. UI com fontes grandes e cards acessíveis.</p>
+          <p><span class="chip">Acessibilidade</span> <span class="chip">HTML/CSS</span></p>
+          <a class="more" href="#" aria-label="Abrir Connect 60+">Ver online</a>
+        </div>
+      </article>
+      <article class="card project">
+        <div class="thumb" aria-hidden="true" style="background-image:linear-gradient(135deg,rgba(255,77,166,.45),rgba(179,136,255,.40)),url('https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?q=80&w=800&auto=format&fit=crop'); background-size:cover; background-position:center"></div>
+        <div>
+          <h3>Arduino — Sensor HC-SR04 + LEDs</h3>
+          <p>Leitura de distância para acionar LEDs por faixa. Doc bonitinha e replicável pra sala de aula.</p>
+          <p><span class="chip">C / Arduino</span></p>
+        </div>
+      </article>
+      <article class="card project">
+        <div class="thumb" aria-hidden="true" style="background-image:linear-gradient(135deg,rgba(255,77,166,.45),rgba(179,136,255,.40)),url('https://images.unsplash.com/photo-1518779578993-ec3579fee39f?q=80&w=800&auto=format&fit=crop'); background-size:cover; background-position:center"></div>
+        <div>
+          <h3>Labs de Infra</h3>
+          <p>AD, DNS, DHCP e IIS no Windows Server + NGINX no Linux com subdomínios.</p>
+          <p><span class="chip">Windows Server</span> <span class="chip">Linux</span></p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="habilidades" class="container">
+    <h2 class="section-title">Habilidades</h2>
+    <div class="grid grid-3">
+      <div class="card"><h3>Front-end</h3><p>HTML, CSS (responsivo), JavaScript, UI clean e fofa.</p></div>
+      <div class="card"><h3>Back-end</h3><p>PHP básico, rotas simples, integração com MySQL.</p></div>
+      <div class="card"><h3>Banco de dados</h3><p>Modelagem, CRUD, chaves estrangeiras, normalização básica.</p></div>
+      <div class="card"><h3>Segurança & Redes</h3><p>SQL Injection (noções e mitigação), reCAPTCHA, AD/DNS/DHCP, NGINX.</p></div>
+      <div class="card"><h3>Ferramentas</h3><p>Git, VS Code, Linux, VirtualBox, XAMPP.</p></div>
+      <div class="card"><h3>Soft skills</h3><p>Organização, foco e comunicação.</p></div>
+    </div>
+  </section>
+
+  <section id="estudos" class="container">
+    <h2 class="section-title">Rumo ao ENEM 2025</h2>
+    <p class="lead">Meta: 750–800. Estratégia: Matemática (Ferreto) todo dia + revisão de Linguagens e treinos de Redação.</p>
+    <div class="grid grid-3" style="margin-top:1rem">
+      <div class="card"><h3>Rotina</h3><p>2h/dia na escola + exercícios à noite. FDS: simulado + correção.</p></div>
+      <div class="card"><h3>Pontos fracos</h3><p>Matemática básica e interpretação. Plano: exercícios progressivos e ENEM 2018–2023.</p></div>
+      <div class="card"><h3>Meta semanal</h3><p>≥ 120 questões resolvidas e revisadas, marcando padrões de erro.</p></div>
+    </div>
+  </section>
+
+  <section id="contato" class="container contact">
+    <div>
+      <h2 class="section-title">Fale comigo</h2>
+      <p class="lead">Curtiu meu trabalho? Me chama!</p>
+      <form action="mailto:seuemail@example.com" method="post" enctype="text/plain">
+        <input type="text" name="nome" placeholder="Seu nome" required>
+        <input type="email" name="email" placeholder="Seu e-mail" required>
+        <textarea name="mensagem" placeholder="Sua mensagem"></textarea>
+        <button class="btn" type="submit">Enviar</button>
+        <p class="lead" style="font-size:.9rem">Ou me encontre: 
+          <a href="https://instagram.com/gabsdailyfit" target="_blank" rel="noopener">Instagram</a> • 
+          <a href="#" target="_blank" rel="noopener">GitHub</a> • 
+          <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+        </p>
+      </form>
+    </div>
+    <aside class="card">
+      <h3 style="margin-top:0">Currículo & Contatos</h3>
+      <p>Quer meu CV em PDF? <a class="more" href="#" aria-label="Baixar currículo">Baixar currículo</a></p>
+      <p><strong>E-mail:</strong> seuemail@example.com<br>
+         <strong>Cidade:</strong> Mongaguá — SP</p>
+      <p><strong>Disponível</strong> para freelas e projetos educacionais.</p>
+    </aside>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="year"></span> Gabs — Feito com ♥, foco e café. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const href = a.getAttribute('href');
+        if(href.length>1){ e.preventDefault(); document.querySelector(href).scrollIntoView({behavior:'smooth', block:'start'}); }
+      });
+    });
+
+    // Ano no rodapé
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Toggle menu mobile
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn && menuBtn.addEventListener('click', ()=>{
+      const open = mobileMenu.style.display === 'grid' || mobileMenu.style.display === 'block';
+      mobileMenu.style.display = open ? 'none' : 'grid';
+      menuBtn.setAttribute('aria-expanded', String(!open));
+    });
+
+    // Alternar tema (claro/escuro)
+    const themeToggle = document.getElementById('themeToggle');
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    let dark = true;
+    function applyTheme(){
+      if(dark){
+        document.documentElement.style.setProperty('--bg', '#130f1a');
+        document.documentElement.style.setProperty('--surface', '#1a1624');
+        document.documentElement.style.setProperty('--soft', '#221b32');
+        document.documentElement.style.setProperty('--text', '#faedf7');
+        document.documentElement.style.setProperty('--muted', '#cdb9d2');
+        themeToggle.textContent = '🌙';
+      } else {
+        document.documentElement.style.setProperty('--bg', '#fff7fd');
+        document.documentElement.style.setProperty('--surface', '#ffffff');
+        document.documentElement.style.setProperty('--soft', '#ffeefe');
+        document.documentElement.style.setProperty('--text', '#2a2436');
+        document.documentElement.style.setProperty('--muted', '#6b5674');
+        themeToggle.textContent = '☀️';
+      }
+    }
+    dark = prefersDark; applyTheme();
+    themeToggle && themeToggle.addEventListener('click', ()=>{ dark = !dark; applyTheme(); try{localStorage.setItem('gabs-theme', dark?'dark':'light');}catch{} });
+    try{ const saved = localStorage.getItem('gabs-theme'); if(saved){ dark = (saved==='dark'); applyTheme(); } }catch{}
+  </script>
+</body>
+</html>
